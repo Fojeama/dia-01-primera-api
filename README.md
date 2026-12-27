@@ -19,7 +19,7 @@ La aplicación dispone de varios endpoints que permiten consultar información, 
 
 Clonar el repositorio:
 
-git clone URL_DEL_REPOSITORIO
+git clone https://github.com/Fojeama/dia-01-primera-api.git
 
 Acceder a la carpeta:
 
@@ -37,7 +37,7 @@ Instalar dependencias:
 
 python -m pip install -r requirements.txt
 
-Ejecución
+## Ejecución
 
 Iniciar el servidor:
 
