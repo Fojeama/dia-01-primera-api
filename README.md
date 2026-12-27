@@ -8,12 +8,12 @@ La aplicación dispone de varios endpoints que permiten consultar información, 
 
 ## Tecnologías utilizadas
 
-Python
-FastAPI
-Uvicorn
-HTTP
-JSON
-Git
+- Python
+- FastAPI
+- Uvicorn
+- HTTP
+- JSON
+- Git
 
 ## Instalación
 

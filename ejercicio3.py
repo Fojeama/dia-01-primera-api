@@ -20,10 +20,10 @@ def resta(a: float = 0, b: float = 0):
 
 # Segundo endpoint: Multiplicar
 @app.get("/multiplicar")
-def multiplica(a: float = 0, b: float = 0):
+def multiplicacion(a: float = 0, b: float = 0):
     c = a * b
     return {
-        "operacion": "multiplica",
+        "operacion": "multiplicacion",
         "a": a,
         "b": b,
         "resultado": c
@@ -31,7 +31,7 @@ def multiplica(a: float = 0, b: float = 0):
 
 # Tercer endpoint: Dividir
 @app.get("/dividir")
-def divide(a: float = 0, b: float = 0):
+def division(a: float = 0, b: float = 0):
     if b == 0:
         raise HTTPException(
             status_code = 400,
@@ -40,7 +40,7 @@ def divide(a: float = 0, b: float = 0):
     c = a / b
     
     return {
-        "operacion": "divide",
+        "operacion": "division",
         "a": a,
         "b": b,
         "resultado": c
