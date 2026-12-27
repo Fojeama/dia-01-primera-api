@@ -9,7 +9,7 @@ app = FastAPI(
 
 # Primer endpoint: Restar
 @app.get("/restar")
-def resta(a: int = 0, b: int = 0):
+def resta(a: float = 0, b: float = 0):
     c = a - b
     return {
         "operacion": "resta",
@@ -20,7 +20,7 @@ def resta(a: int = 0, b: int = 0):
 
 # Segundo endpoint: Multiplicar
 @app.get("/multiplicar")
-def multiplica(a: int = 0, b: int = 0):
+def multiplica(a: float = 0, b: float = 0):
     c = a * b
     return {
         "operacion": "multiplica",

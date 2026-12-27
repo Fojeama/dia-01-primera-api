@@ -58,16 +58,17 @@ http://127.0.0.1:8000/docs
 | GET | `/` | Página principal |
 | GET | `/saludo` | Saludo personalizado |
 | GET | `/estado` | Estado del servidor |
-| GET | `/version` | Información de versión
+| GET | `/version` | Información de versión |
 
 ## Objetivos de aprendizaje
 
-Comprender el funcionamiento de una API REST.
-Crear endpoints con FastAPI.
-Trabajar con métodos HTTP.
-Recibir parámetros mediante URL.
-Generar respuestas JSON.
-Probar endpoints mediante Swagger UI.
-Autor
+- Comprender el funcionamiento de una API REST.
+- Crear endpoints con FastAPI.
+- Trabajar con métodos HTTP.
+- Recibir parámetros mediante URL.
+- Generar respuestas JSON.
+- Probar endpoints mediante Swagger UI.
+
+## Autor
 
 Desarrollado como proyecto práctico de aprendizaje de Python y Backend.

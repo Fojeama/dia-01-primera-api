@@ -10,7 +10,7 @@ app = FastAPI(
 # Primer endpoint: Sumar
 @app.get("/sumar")
 
-def suma(a: int = 0, b: int = 0):
+def suma(a: float = 0, b: float = 0):
     c = a + b
     return {
         "operacion": "suma",
