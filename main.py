@@ -10,7 +10,7 @@ app = FastAPI(
 # Endpoint 1: página principal
 @app.get("/")
 def inicio():
-    return{
+    return {
         "mensaje": "Bienvenido a mi primera API",
         "estado": "Funcionando"
     }
@@ -18,7 +18,7 @@ def inicio():
 # Endpoint 2: saludo personalizado
 @app.get("/saludo")
 def saludo(nombre: str = "Desarrollador"):
-    return{
+    return {
         "mensaje": f"Hola, {nombre}!",
         "autor": "Mi primera API"
     }
@@ -26,7 +26,7 @@ def saludo(nombre: str = "Desarrollador"):
 # Endpoint 3: estado del servidor
 @app.get("/estado")
 def estado():
-    return{
+    return {
         "servidor": "Activo",
         "operativo": True
     }
@@ -34,7 +34,7 @@ def estado():
 # Endpoint 4: versión de la API
 @app.get("/version")
 def version():
-    return{
+    return {
         "aplicacion": "Mi primera API",
         "version": "1.0.0",
         "tecnologia": "FastAPI"

@@ -12,6 +12,9 @@ app = FastAPI(
 
 def suma(a: int = 0, b: int = 0):
     c = a + b
-    return{
-        "resultado": f"{a} + {b} = {c}"
+    return {
+        "operacion": "suma",
+        "a": a,
+        "b": b,
+        "resultado": c
     }

@@ -10,8 +10,8 @@ app = FastAPI(
 # Primer endpoint: Información
 @app.get("/informacion")
 def info():
-    return{
-        "nombreAplicacion": "Ejercicio1",
+    return {
+        "nombre_aplicacion": "Ejercicio1",
         "desarrollador": "Fran",
         "lenguaje": "Python",
         "framework": "FastAPI"

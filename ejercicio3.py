@@ -1,4 +1,4 @@
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 
 # Creamos la aplicación
 app = FastAPI(
@@ -11,27 +11,37 @@ app = FastAPI(
 @app.get("/restar")
 def resta(a: int = 0, b: int = 0):
     c = a - b
-    return{
-        "resultado": f"{a} - {b} = {c}"
+    return {
+        "operacion": "resta",
+        "a": a,
+        "b": b,
+        "resultado": c
     }
 
 # Segundo endpoint: Multiplicar
 @app.get("/multiplicar")
 def multiplica(a: int = 0, b: int = 0):
     c = a * b
-    return{
-        "resultado": f"{a} * {b} = {c}"
+    return {
+        "operacion": "multiplica",
+        "a": a,
+        "b": b,
+        "resultado": c
     }
 
 # Tercer endpoint: Dividir
 @app.get("/dividir")
-def divide(a: int = 0, b: int = 0):
-    if b != 0:
-            c = a / b
-            return{
-                 "resultado": f"{a} / {b} = {c}"
-            }
-    else:
-        return{
-             "Error: No se puede dividir entre cero."
-        }
+def divide(a: float = 0, b: float = 0):
+    if b == 0:
+        raise HTTPException(
+            status_code = 400,
+            detail = "No se puede dividir entre cero"
+        )
+    c = a / b
+    
+    return {
+        "operacion": "divide",
+        "a": a,
+        "b": b,
+        "resultado": c
+    }

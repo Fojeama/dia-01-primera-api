@@ -1,12 +1,12 @@
-Mi primera API con FastAPI
+# Mi primera API con FastAPI
 
-Descripción
+## Descripción
 
 Este proyecto consiste en el desarrollo de una API REST básica utilizando Python y FastAPI como parte de mi formación como desarrollador backend.
 
 La aplicación dispone de varios endpoints que permiten consultar información, enviar parámetros y obtener respuestas en formato JSON.
 
-Tecnologías utilizadas
+## Tecnologías utilizadas
 
 Python
 FastAPI
@@ -15,7 +15,7 @@ HTTP
 JSON
 Git
 
-Instalación
+## Instalación
 
 Clonar el repositorio:
 
@@ -51,38 +51,17 @@ Documentación interactiva (Swagger):
 
 http://127.0.0.1:8000/docs
 
-Endpoints disponibles
+## Endpoints disponibles
 
-Método
+| Método | Endpoint | Descripción |
+|---|---|---|
+| GET | `/` | Página principal |
+| GET | `/saludo` | Saludo personalizado |
+| GET | `/estado` | Estado del servidor |
+| GET | `/version` | Información de versión
 
-Endpoint
+## Objetivos de aprendizaje
 
-Descripción
-
-GET
-
-/
-
-Página de inicio
-
-GET
-
-/saludo
-
-Saludo personalizado
-
-GET
-
-/estado
-
-Estado del servidor
-
-GET
-
-/version
-
-Información de versión
-Objetivos de aprendizaje
 Comprender el funcionamiento de una API REST.
 Crear endpoints con FastAPI.
 Trabajar con métodos HTTP.
